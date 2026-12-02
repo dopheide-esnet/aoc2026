@@ -8,8 +8,6 @@ if testcase:
 else:
     file = "input.txt"
 
-
-        
 def TestWorks():
     return True
 
