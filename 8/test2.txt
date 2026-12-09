@@ -1,0 +1,3 @@
+Seed: hwsvcdtg
+Password start: 10000
+Password length: 16
