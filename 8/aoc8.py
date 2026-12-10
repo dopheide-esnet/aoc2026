@@ -2,7 +2,7 @@
 
 import re
 
-testcase = True
+testcase = False
 if testcase:
     file = "test.txt"
 else:
@@ -46,29 +46,39 @@ def run_with_file(input_file):
 
     password = my_string[start-1:start-1+length]
 
-    # Part 2... is this one where we have to find a repeating pattern?
+    # Part 2
+#    print(my_string,len(my_string))
 
     step = 1
     end = 100000000000000 + start
+#    end = start
     my_string = seed
-    fake_string_len = 1
-    while(fake_string_len < end):
+    fake_string_len = len(seed)
+    while(fake_string_len < (end + length)):
         # we're going to modify my_string in place so we aren't passing around copies
-        if(len(my_string) < 14142137 + length):
+        if(len(my_string) < 2*14142137 + length):
+#        if(len(my_string) < 19 + length):
+#        if(len(my_string) < 19 + length):
             i = step-1
             s = my_string[i:i+step]
             s=s[::-1]
             my_string = my_string + s
-        step += 1
         prev_string_len = fake_string_len
         fake_string_len = fake_string_len + step
-    print("endstep",step)
-    print("prev_string_len",prev_string_len)
-    print("fake_string_len",fake_string_len)
-    offset = (end-prev_string_len)
-    print("offset",offset)
+        step += 1
 
-    total2 = my_string[offset:offset+length]
+    print("len",len(my_string))
+    step = step - 1
+    print("endstep",step)
+    offset = end - prev_string_len
+    print("offset",offset)
+    print("prev_string_len",prev_string_len)
+    blaa = my_string[step:step+step]
+    blaa=blaa[::-1]
+#    print("blaa",blaa)
+
+    total2 = blaa[offset:offset+length]
+#    total2 = my_string[159:159+8]
 
 
     # we'll reach the end after 14142137 steps (for a start of 60, our start is bigger )
