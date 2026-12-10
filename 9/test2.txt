@@ -1,0 +1,35 @@
+F-7#F7
+L.....
+F..JF.
+L..7..
+F.....
+L-J#LJ
+
+
+F-7#F7
+L..FJ|
+F..JFJ
+L..7L7
+F..L7|
+L-J#LJ
+
+We did "DeepTraces" on rows/columns
+which let us know we needed two 'right' hand connections
+with only two spots they could be.
+
+Then we did FindTraces a bunch.
+
+Now we see row F..L7|
+
+It's missing an 'up' and a 'left' connected to F
+since we also have to connect to the J underneath
+we have no choice, but to do J|
+
+F-7#F7
+L..FJ|
+F..JFJ
+L7F7L7
+FJ|L7|
+L-J#LJ
+
+
